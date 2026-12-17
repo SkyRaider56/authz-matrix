@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# Reports
+reports/
+allure-results/
+# Secrets and local config
+.env
+*.local.*
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
